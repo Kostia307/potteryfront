@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+h2 {
+  margin: 10px;
+}
+
+body {
+  background-color: #FFF4E3;
+  font-family: cursive;
+}
+
+a, .link-btn {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.log-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.auth-container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 25px;
+  width: 350px;
+  text-align: center;
+
+  box-shadow:
+          0 0 30px rgba(255, 190, 92, 0.5);
+}
+
+.flex-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.site-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FFE2B8;
+  width: 100%;
+  padding: 1rem 2rem;
+  height: 50px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  height: 100%;
+}
+.content {
+  flex: 1;
+  padding: 20px;
+  width: 100%;
+}
+
+.main-footer {
+  background-color: #FFE2B8;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  text-align: left;
+  position: fixed;
+}
+
+.dashboard-link {
+  margin: 10px;
+}
+
+.link-btn {
+  background-color: #FFF4E3;
+  border-radius: 8px;
+  border-style: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  font-family: cursive;
+  height: 40px;
+  line-height: 20px;
+  margin: 10px;
+  outline: none;
+  padding: 10px 16px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  transition: color 100ms;
+  vertical-align: baseline;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.link-btn:hover,
+.link-btn:focus {
+  background-color: #FFAB2E;
+}
+
+a:hover {
+  color: #FFAB2E;
+}
+
+.forum-link {
+  margin: 10px;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px 0;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  padding: 10px;
+}
+
+.post-card:hover {
+  transform: translateY(-8px);
+}
