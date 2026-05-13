@@ -145,3 +145,23 @@ a:hover {
 .post-card:hover {
   transform: translateY(-8px);
 }
+
+.create-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 20px 0;
+}
+
+.create-post-form input,
+.create-post-form textarea {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.create-post-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}

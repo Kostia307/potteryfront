@@ -18,3 +18,10 @@ export const getPosts = async () => {
         throw error;
     }
 };
+
+export const deletePost = async (id) => {
+    const user = JSON.parse(localStorage.getItem('user'));
+    return axios.delete(`${API_URL}/${id}`, {
+        headers: { Authorization: user?.token ? `Bearer ${user.token}` : '' }
+    });
+};
